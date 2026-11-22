@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-11-21) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-11-21) — no description
-    └── CVE (Python, pushed 2026-11-21) — no description
+    ├── ThreatVision (Python, pushed 2026-11-22) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-11-22) — no description
+    └── CVE (Python, pushed 2026-11-22) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-738-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-405-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-11-21 04:58 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-11-22 04:21 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -72,10 +72,10 @@
 #### ▸ Sploitus (exploits & CVEs)
 
 - <code>2026-12-05</code> · [Security Advisory Ivanti Endpoint Manager (EPM) May 2026 exploit](https://sploitus.com/exploit?id=IVANTI:39F643D7379EB957A047795166410B36&utm_source=rss&utm_medium=rss)
-- <code>2026-11-21</code> · [Exploit for CVE-2026-104884](https://sploitus.com/exploit?id=F40613BD-E52D-5CB0-B628-E8005B89921F&utm_source=rss&utm_medium=rss)
-- <code>2026-11-21</code> · [claude-code-security-audit exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ABHISHEK2512MISHRA-CLAUDE-CODE-SECURITY-AUDIT&utm_source=rss&utm_medium=rss)
-- <code>2026-11-21</code> · [B63-POC-CVE-2026-75650 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BASESIXTYTHREE-B63-POC-CVE-2026-75650&utm_source=rss&utm_medium=rss)
-- <code>2026-11-21</code> · [CVE-2025-40554 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-SKYNOXK-CVE-2025-40554&utm_source=rss&utm_medium=rss)
+- <code>2026-11-22</code> · [Exploit for Incorrect Authorization in Linuxfoundation Nats-Server](https://sploitus.com/exploit?id=A3E13DD8-378A-5FD1-A222-1CE39727E305&utm_source=rss&utm_medium=rss)
+- <code>2026-11-22</code> · [cve-2016-7255_x86_x64 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BBOLMIN-CVE-2016-7255_X86_X64&utm_source=rss&utm_medium=rss)
+- <code>2026-11-22</code> · [Exploit for Uncontrolled Resource Consumption in Linuxfoundation Na…](https://sploitus.com/exploit?id=6FC400E6-8B22-5C15-A787-9EB7D8662C37&utm_source=rss&utm_medium=rss)
+- <code>2026-11-22</code> · [cve-2022-24785-poc-lab exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ANOMALOUSVECTORS-CVE-2022-24785-POC-LAB&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
