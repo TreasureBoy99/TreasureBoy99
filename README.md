@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-11-24) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-11-24) — no description
-    └── LunaTV-config (JavaScript, pushed 2026-11-24) — Restored from anonymous99-Rise
+    ├── ThreatVision (Python, pushed 2026-11-25) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-11-25) — no description
+    └── VulnWatchDog (Python, pushed 2026-11-25) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-10-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-479-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-10-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-888-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-11-24 07:46 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-11-25 06:19 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -69,14 +69,6 @@
 **Latest from the sources I follow:**
 
 <!-- DYNAMIC:START -->
-#### ▸ Sploitus (exploits & CVEs)
-
-- <code>2026-12-05</code> · [Security Advisory Ivanti Endpoint Manager (EPM) May 2026 exploit](https://sploitus.com/exploit?id=IVANTI:39F643D7379EB957A047795166410B36&utm_source=rss&utm_medium=rss)
-- <code>2026-11-24</code> · [ACSAS-Backend exploit](https://sploitus.com/exploit?id=27BAC170-6988-5E98-8A3C-3A760A766DDF&utm_source=rss&utm_medium=rss)
-- <code>2026-11-24</code> · [Exploit for CVE-2026-110858](https://sploitus.com/exploit?id=F6FA0128-59FB-53B1-B0CE-B602CB849E00&utm_source=rss&utm_medium=rss)
-- <code>2026-11-24</code> · [CVE-2026-39987-Marimo-Preauth-RCE exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-LAREMONTADA12-CVE-2026-39987-MARIMO-PREAUTH-RCE&utm_source=rss&utm_medium=rss)
-- <code>2026-11-24</code> · [PanOsExploitMultitool](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-REGENT8SH-PANOSEXPLOITMULTITOOL&utm_source=rss&utm_medium=rss)
-
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
 - <code>2026-02-15</code> · [OpenClaw, OpenAI and the future](https://steipete.me/posts/2026/openclaw/)
