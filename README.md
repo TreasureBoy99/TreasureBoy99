@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-01) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-01) — no description
-    └── CVE (Python, pushed 2026-12-01) — no description
+    ├── ThreatVision (Python, pushed 2026-12-02) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-02) — no description
+    └── LunaTV-config (JavaScript, pushed 2026-12-02) — Restored from anonymous99-Rise
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-1656-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-884-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-01 13:21 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-02 19:26 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -72,10 +72,10 @@
 #### ▸ Sploitus (exploits & CVEs)
 
 - <code>2026-12-05</code> · [Security Advisory Ivanti Endpoint Manager (EPM) May 2026 exploit](https://sploitus.com/exploit?id=IVANTI:39F643D7379EB957A047795166410B36&utm_source=rss&utm_medium=rss)
-- <code>2026-12-01</code> · [CVE-2014-6287 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-NIKA0X38-CVE-2014-6287&utm_source=rss&utm_medium=rss)
-- <code>2026-12-01</code> · [Vulners Software Audit exploit](https://sploitus.com/exploit?id=KS:SCANNER-VULNERS-SOFTWARE_AUDIT&utm_source=rss&utm_medium=rss)
-- <code>2026-12-01</code> · [watchTowr-vs-Citrix-Netscaler-PreAuth-RCE-CVE-2026-8452 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-WATCHTOWRLABS-WATCHTOWR-VS-CITRIX-NETSCALER-PREAUTH-RCE-CVE-2026-8452&utm_source=rss&utm_medium=rss)
-- <code>2026-12-01</code> · [CVE-2020-0601 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BLUETEAMSTEVE-CVE-2020-0601&utm_source=rss&utm_medium=rss)
+- <code>2026-12-02</code> · [CVE-2025-65817 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ISTAARKK-CVE-2025-65817&utm_source=rss&utm_medium=rss)
+- <code>2026-12-02</code> · [InfoHound exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-FUNDACIO-I2CAT-INFOHOUND&utm_source=rss&utm_medium=rss)
+- <code>2026-12-02</code> · [CVE-2018-5354 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-MISSING0X00-CVE-2018-5354&utm_source=rss&utm_medium=rss)
+- <code>2026-12-02</code> · [CVE-2022-43110 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-READY2DISCLOSE-CVE-2022-43110&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
@@ -85,9 +85,9 @@
 
 #### ▸ [trailofbits](https://blog.trailofbits.com/feed/)
 
+- <code>2026-12-01</code> · [Answering your questions about Anthropic's lattice cryptography res…](https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/)
 - <code>2026-11-06</code> · [After Binance, check what your signing systems can approve](https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/)
 - <code>2026-11-03</code> · [The cryptography behind electronic voting (and why paper ballots ar…](https://blog.trailofbits.com/2026/11/03/the-cryptography-behind-electronic-voting-and-why-paper-ballots-are-still-essential/)
-- <code>2026-11-02</code> · [Backporting security fixes at scale with Codex](https://blog.trailofbits.com/2026/11/02/backporting-security-fixes-at-scale-with-codex/)
 <!-- DYNAMIC:END -->
 
 ---
