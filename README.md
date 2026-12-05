@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-04) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-04) — no description
-    └── mpvulnHub (Python, pushed 2026-12-04) — Restored from anonymous99-Rise
+    ├── ThreatVision (Python, pushed 2026-12-05) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-05) — no description
+    └── CVE (Python, pushed 2026-12-05) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-582-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-638-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-04 12:16 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-05 05:28 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -72,10 +72,10 @@
 #### ▸ Sploitus (exploits & CVEs)
 
 - <code>2026-12-05</code> · [Security Advisory Ivanti Endpoint Manager (EPM) May 2026 exploit](https://sploitus.com/exploit?id=IVANTI:39F643D7379EB957A047795166410B36&utm_source=rss&utm_medium=rss)
-- <code>2026-12-04</code> · [skillspector exploit](https://sploitus.com/exploit?id=EFE7E316-2520-5891-AF6D-A1E4E2A36871&utm_source=rss&utm_medium=rss)
-- <code>2026-12-04</code> · [CVE-2017-3506 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-AL1EX-CVE-2017-3506&utm_source=rss&utm_medium=rss)
-- <code>2026-12-04</code> · [Exploit for Use After Free in Linux Linux_Kernel](https://sploitus.com/exploit?id=295B1F40-D446-5CF7-A35D-491651EE3DCA&utm_source=rss&utm_medium=rss)
-- <code>2026-12-04</code> · [CVE-2025-27007-OttoKit-exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ABSHOLI7LY-CVE-2025-27007-OTTOKIT-EXPLOIT&utm_source=rss&utm_medium=rss)
+- <code>2026-12-05</code> · [Security-Portfolio exploit](https://sploitus.com/exploit?id=8DAFA11F-BEEC-5142-91CA-DD12A4D8CE36&utm_source=rss&utm_medium=rss)
+- <code>2026-12-05</code> · [applications-manager-scanner exploit](https://sploitus.com/exploit?id=C3281058-9456-55BB-BAE6-4105439ABC17&utm_source=rss&utm_medium=rss)
+- <code>2026-12-05</code> · [Exploit for Use of Cryptographically Weak Pseudo-Random Number Gene…](https://sploitus.com/exploit?id=E12E2369-1600-5F0F-8E55-DD39F9419656&utm_source=rss&utm_medium=rss)
+- <code>2026-12-05</code> · [CVE-2026-52782 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ABRAXAS-CVE-2026-52782&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
