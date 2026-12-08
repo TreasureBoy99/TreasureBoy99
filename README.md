@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-07) — no description
-    ├── All-Defense-Tool (Python, pushed 2026-12-07) — Restored from anonymous99-Rise
-    └── ai-daily-newsletter (Python, pushed 2026-12-07) — no description
+    ├── ThreatVision (Python, pushed 2026-12-08) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-08) — no description
+    └── CVE (Python, pushed 2026-12-08) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-547-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-10-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-524-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-07 05:28 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-08 09:12 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-07</code> · [ascan exploit](https://sploitus.com/exploit?id=F8A9989B-2406-5C65-9CE5-E05DD46C7ADE&utm_source=rss&utm_medium=rss)
-- <code>2026-12-07</code> · [Exploit for CVE-2026-68548](https://sploitus.com/exploit?id=EBD50348-98C9-5F67-B488-178AA4261CBF&utm_source=rss&utm_medium=rss)
-- <code>2026-12-07</code> · [pwnkit exploit](https://sploitus.com/exploit?id=80EB9D45-9992-500E-8EC9-DBA4A21E1594&utm_source=rss&utm_medium=rss)
-- <code>2026-12-07</code> · [nodejsscan exploit](https://sploitus.com/exploit?id=KITPLOIT:2393613598511641260&utm_source=rss&utm_medium=rss)
-- <code>2026-12-07</code> · [dnscat2 exploit](https://sploitus.com/exploit?id=KITPLOIT:5613338793403704957&utm_source=rss&utm_medium=rss)
+- <code>2026-12-08</code> · [Windows-10-CVEs-Poc exploit](https://sploitus.com/exploit?id=B749AEC8-C2BC-51CD-82E8-7769B9BF082B&utm_source=rss&utm_medium=rss)
+- <code>2026-12-08</code> · [Exploit for CVE-2026-49777](https://sploitus.com/exploit?id=63119B3A-B8D1-5ACE-A3D2-5732614B00E4&utm_source=rss&utm_medium=rss)
+- <code>2026-12-08</code> · [PHP: Use-After-Free exploit](https://sploitus.com/exploit?id=1DAYEXPLOIT:CVE-2026-109618&utm_source=rss&utm_medium=rss)
+- <code>2026-12-08</code> · [Exploit for CVE-2026-64854](https://sploitus.com/exploit?id=613CF565-284F-5966-AF8F-0A71B07E8932&utm_source=rss&utm_medium=rss)
+- <code>2026-12-08</code> · [Exploit for Incomplete List of Disallowed Inputs in Kestra](https://sploitus.com/exploit?id=4E41572B-FAFE-5A02-B28B-72624EABC001&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
