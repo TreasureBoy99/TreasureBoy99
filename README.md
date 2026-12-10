@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-09) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-09) — no description
-    └── VulnWatchDog (Python, pushed 2026-12-09) — no description
+    ├── ThreatVision (Python, pushed 2026-12-10) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-10) — no description
+    └── VulnWatchDog (Python, pushed 2026-12-10) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-10-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-2289-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-10-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-912-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-09 08:49 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-10 12:19 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-09</code> · [Exploit for CVE-2026-142748](https://sploitus.com/exploit?id=1D9DB52D-6408-51F1-95DD-94C007E6E430&utm_source=rss&utm_medium=rss)
-- <code>2026-12-09</code> · [Exploit for Code Injection in Trueconf Trueconf_Server](https://sploitus.com/exploit?id=4450E83B-017D-5157-929E-81568A428FD4&utm_source=rss&utm_medium=rss)
-- <code>2026-12-09</code> · [Exploit for CVE-2026-142748](https://sploitus.com/exploit?id=361215EB-7AE3-58EC-990C-FF83933C5D72&utm_source=rss&utm_medium=rss)
-- <code>2026-12-09</code> · [Exploit for Deserialization of Untrusted Data in Qwik](https://sploitus.com/exploit?id=3673C53B-6351-5957-9AC8-A2C262EA84E5&utm_source=rss&utm_medium=rss)
-- <code>2026-12-09</code> · [Exploit for OS Command Injection in Wegia](https://sploitus.com/exploit?id=E9CDE44F-26C1-5F41-9186-017CD666897E&utm_source=rss&utm_medium=rss)
+- <code>2026-12-10</code> · [Exploit for Eval Injection in Cisco Asyncos](https://sploitus.com/exploit?id=627784D4-1E7B-5282-9351-6C929B8F6DC1&utm_source=rss&utm_medium=rss)
+- <code>2026-12-10</code> · [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=3C17AC84-DB7F-53F8-BC52-C869292C75DD&utm_source=rss&utm_medium=rss)
+- <code>2026-12-10</code> · [Exploit for CVE-2026-1830](https://sploitus.com/exploit?id=71836C92-256F-50B9-9799-0B98FF895B7A&utm_source=rss&utm_medium=rss)
+- <code>2026-12-10</code> · [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=FAB4AED5-494D-5B56-9E0C-881C1545D6A1&utm_source=rss&utm_medium=rss)
+- <code>2026-12-10</code> · [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=4E79B84D-06EC-556C-A08F-80E6DA48101E&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
@@ -85,9 +85,9 @@
 
 #### ▸ [trailofbits](https://blog.trailofbits.com/feed/)
 
+- <code>2026-12-10</code> · [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
 - <code>2026-12-08</code> · [A patching playbook built from 500+ merged fixes](https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/)
 - <code>2026-12-01</code> · [Answering your questions about Anthropic's lattice cryptography res…](https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/)
-- <code>2026-11-06</code> · [After Binance, check what your signing systems can approve](https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/)
 <!-- DYNAMIC:END -->
 
 ---
