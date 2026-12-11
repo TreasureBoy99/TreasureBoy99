@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-10) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-10) — no description
-    └── VulnWatchDog (Python, pushed 2026-12-10) — no description
+    ├── ThreatVision (Python, pushed 2026-12-11) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-11) — no description
+    └── mpvulnHub (Python, pushed 2026-12-11) — Restored from anonymous99-Rise
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-10-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-912-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-684-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-10 12:19 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-11 13:00 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-10</code> · [Exploit for Eval Injection in Cisco Asyncos](https://sploitus.com/exploit?id=627784D4-1E7B-5282-9351-6C929B8F6DC1&utm_source=rss&utm_medium=rss)
-- <code>2026-12-10</code> · [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=3C17AC84-DB7F-53F8-BC52-C869292C75DD&utm_source=rss&utm_medium=rss)
-- <code>2026-12-10</code> · [Exploit for CVE-2026-1830](https://sploitus.com/exploit?id=71836C92-256F-50B9-9799-0B98FF895B7A&utm_source=rss&utm_medium=rss)
-- <code>2026-12-10</code> · [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=FAB4AED5-494D-5B56-9E0C-881C1545D6A1&utm_source=rss&utm_medium=rss)
-- <code>2026-12-10</code> · [Exploit for Code Injection in Microsoft](https://sploitus.com/exploit?id=4E79B84D-06EC-556C-A08F-80E6DA48101E&utm_source=rss&utm_medium=rss)
+- <code>2026-12-11</code> · [NemesIIS-CVE-2026-142748 exploit](https://sploitus.com/exploit?id=B0C5A798-6FE4-5950-8EEC-E4C797656A12&utm_source=rss&utm_medium=rss)
+- <code>2026-12-11</code> · [CVE-2026-142748-NemesIIS exploit](https://sploitus.com/exploit?id=5912BABF-9FE7-571A-B4C2-E0D598D3DE84&utm_source=rss&utm_medium=rss)
+- <code>2026-12-11</code> · [nemesiis-poc exploit](https://sploitus.com/exploit?id=D2370767-BF14-5EBA-8BD2-6F9E129AC2D6&utm_source=rss&utm_medium=rss)
+- <code>2026-12-11</code> · [Exploit for CVE-2026-149132](https://sploitus.com/exploit?id=D28FC463-D539-52B9-85B0-81F5FFCAD1D4&utm_source=rss&utm_medium=rss)
+- <code>2026-12-11</code> · [Exploit for CVE-2026-149307](https://sploitus.com/exploit?id=DDFBBD41-C425-5CFA-8C3F-E48FF940A081&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
