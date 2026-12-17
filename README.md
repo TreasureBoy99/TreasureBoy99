@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-16) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-16) — no description
-    └── LunaTV-config (JavaScript, pushed 2026-12-16) — Restored from anonymous99-Rise
+    ├── ThreatVision (Python, pushed 2026-12-17) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-17) — no description
+    └── CVE (Python, pushed 2026-12-17) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-1113-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-1039-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-16 10:42 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-17 04:03 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-16</code> · [iOS kernel exploit research targeting AppleAVD and IOSurface primit…](https://sploitus.com/exploit?id=7A25183E-35EA-5D68-AD56-BA1E47859ED9&utm_source=rss&utm_medium=rss)
-- <code>2026-12-16</code> · [CVE-2026-127507 Oracle XML DB Pre-Auth RCE Exploit](https://sploitus.com/exploit?id=FF9D83A3-B06D-5578-A799-E46C382DBFA2&utm_source=rss&utm_medium=rss)
-- <code>2026-12-16</code> · [UserPro WordPress Plugin Privilege Escalation Exploit](https://sploitus.com/exploit?id=46859EE9-C7C6-53AF-AA20-18A2848BB71C&utm_source=rss&utm_medium=rss)
-- <code>2026-12-16</code> · [CVE-2020-1571 Windows Error Reporting exploit with reparse point an…](https://sploitus.com/exploit?id=7BF3A0C5-8141-5347-A50E-D8214A88B433&utm_source=rss&utm_medium=rss)
-- <code>2026-12-16</code> · [DoubleJunctionEoP — Windows Elevation of Privilege via NTFS Junctio…](https://sploitus.com/exploit?id=59179F11-7921-51BA-91D4-38A6F1217AED&utm_source=rss&utm_medium=rss)
+- <code>2026-12-17</code> · [PHP-FPM Worker Exploitation Framework for Remote Code Execution](https://sploitus.com/exploit?id=EA2BE4FB-2331-5FEA-B234-D3CCD0DDC81F&utm_source=rss&utm_medium=rss)
+- <code>2026-12-17</code> · [NemesIIS Unauthenticated ASP.NET RCE Exploit for IIS](https://sploitus.com/exploit?id=C208957D-BCA7-59B2-A01D-E27A87EF0805&utm_source=rss&utm_medium=rss)
+- <code>2026-12-17</code> · [Nemesiis Exchange RCE exploit scripts for ports 443 and 444](https://sploitus.com/exploit?id=C1E057A0-B209-592C-9099-7202681F3B40&utm_source=rss&utm_medium=rss)
+- <code>2026-12-17</code> · [DirtyWrap kTLS-based local privilege escalation exploit](https://sploitus.com/exploit?id=E663F4E1-0BE8-5171-8B15-F4CA33926190&utm_source=rss&utm_medium=rss)
+- <code>2026-12-17</code> · [Android root installation kit with su binary and rootd daemon exploit](https://sploitus.com/exploit?id=FCC94534-4E69-5008-8580-807312240DC1&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
