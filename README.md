@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-18) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-18) — no description
-    └── VulnWatchDog (Python, pushed 2026-12-18) — no description
+    ├── ThreatVision (Python, pushed 2026-12-19) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-19) — no description
+    └── VulnWatchDog (Python, pushed 2026-12-19) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-896-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-514-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-18 03:25 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-19 03:20 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-18</code> · [PS5 14.20 Browser Exploit Chain](https://sploitus.com/exploit?id=290F89BA-DB4E-5E28-8794-A17E8BF71225&utm_source=rss&utm_medium=rss)
-- <code>2026-12-18</code> · [Security vulnerability analysis and proof-of-concept exploits for d…](https://sploitus.com/exploit?id=3F7BFA59-5EDB-5C99-A5E5-EF492ADBAD3C&utm_source=rss&utm_medium=rss)
-- <code>2026-12-18</code> · [Minimal Python Script Spawning a Bash Shell exploit](https://sploitus.com/exploit?id=B5457E9B-9A69-51C6-BD77-4FB84B2F29E5&utm_source=rss&utm_medium=rss)
-- <code>2026-12-17</code> · [ipwnrecovery - Python 2 USB exploit toolkit for iOS device jailbrea…](https://sploitus.com/exploit?id=E58B2EC6-259B-5FDE-A8B0-C69800481DD6&utm_source=rss&utm_medium=rss)
-- <code>2026-12-17</code> · [Garmin DriveSmart 50 Exploit Payload Generator and Crash Analyzer](https://sploitus.com/exploit?id=DAF91AB7-ECAE-515D-BA52-C97E6FC36C77&utm_source=rss&utm_medium=rss)
+- <code>2026-12-19</code> · [Kingdee K3Cloud WCF Unauthenticated File Write RCE Exploit](https://sploitus.com/exploit?id=589CCB60-A2BF-5518-B397-941ACFD53F37&utm_source=rss&utm_medium=rss)
+- <code>2026-12-19</code> · [moto-abl-bufswap-unlock exploit](https://sploitus.com/exploit?id=F266B69B-F435-5F83-80D6-30173C8D1BBA&utm_source=rss&utm_medium=rss)
+- <code>2026-12-19</code> · [NemesIIS — IIS ASP.NET Web Shell Exploitation Tool in Python](https://sploitus.com/exploit?id=A5C92C8E-EC1C-5AE3-AF4D-BA5EF3217720&utm_source=rss&utm_medium=rss)
+- <code>2026-12-18</code> · [FLOWWEAVER Langflow CVE-2026-9198 RCE Exploit](https://sploitus.com/exploit?id=9D837835-DA1A-51B6-8E08-1565E981E588&utm_source=rss&utm_medium=rss)
+- <code>2026-12-18</code> · [MCPFORGE LiteLLM RCE Exploit Chain Tool](https://sploitus.com/exploit?id=B5FBFBEA-7527-5361-8AD6-D6FFB21C47FE&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
