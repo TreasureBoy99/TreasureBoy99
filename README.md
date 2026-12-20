@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-19) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-19) — no description
-    └── VulnWatchDog (Python, pushed 2026-12-19) — no description
+    ├── VulnWatchDog (Python, pushed 2026-12-20) — no description
+    ├── ThreatVision (Python, pushed 2026-12-20) — no description
+    └── ai-daily-newsletter (Python, pushed 2026-12-20) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-514-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-8-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-19 03:20 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-20 03:00 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-19</code> · [Kingdee K3Cloud WCF Unauthenticated File Write RCE Exploit](https://sploitus.com/exploit?id=589CCB60-A2BF-5518-B397-941ACFD53F37&utm_source=rss&utm_medium=rss)
-- <code>2026-12-19</code> · [moto-abl-bufswap-unlock exploit](https://sploitus.com/exploit?id=F266B69B-F435-5F83-80D6-30173C8D1BBA&utm_source=rss&utm_medium=rss)
-- <code>2026-12-19</code> · [NemesIIS — IIS ASP.NET Web Shell Exploitation Tool in Python](https://sploitus.com/exploit?id=A5C92C8E-EC1C-5AE3-AF4D-BA5EF3217720&utm_source=rss&utm_medium=rss)
-- <code>2026-12-18</code> · [FLOWWEAVER Langflow CVE-2026-9198 RCE Exploit](https://sploitus.com/exploit?id=9D837835-DA1A-51B6-8E08-1565E981E588&utm_source=rss&utm_medium=rss)
-- <code>2026-12-18</code> · [MCPFORGE LiteLLM RCE Exploit Chain Tool](https://sploitus.com/exploit?id=B5FBFBEA-7527-5361-8AD6-D6FFB21C47FE&utm_source=rss&utm_medium=rss)
+- <code>2026-12-20</code> · [BootRoot Android kernel exploit chain with Shizuku privilege escala…](https://sploitus.com/exploit?id=D56C2CAD-A5A9-50CD-A69A-A71CC1CDC920&utm_source=rss&utm_medium=rss)
+- <code>2026-12-20</code> · [Keycloak CVE-2026-127227 Exploit and Vulnerability Checker](https://sploitus.com/exploit?id=CFC9704A-5325-52A2-A930-6013A4610AC4&utm_source=rss&utm_medium=rss)
+- <code>2026-12-20</code> · [Nemesiis Ruby scanner for IIS ASP.NET code injection via WinSxS pat…](https://sploitus.com/exploit?id=4C977C16-0C3E-5856-842C-EE53EE4319AB&utm_source=rss&utm_medium=rss)
+- <code>2026-12-20</code> · [Coldcard Yasmarang PRNG Seed Recovery Tool with Hidden Data Exfiltr…](https://sploitus.com/exploit?id=8BFF69C0-7FD0-5050-A8D5-A073B64FD91D&utm_source=rss&utm_medium=rss)
+- <code>2026-12-20</code> · [Keycloak CVE-2026-114461 WebAuthn Authentication Bypass Proof of Co…](https://sploitus.com/exploit?id=0FB86139-3D41-5F1B-8C30-17B2C8E3DCB1&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
