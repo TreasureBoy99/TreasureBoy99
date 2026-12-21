@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── VulnWatchDog (Python, pushed 2026-12-20) — no description
-    ├── ThreatVision (Python, pushed 2026-12-20) — no description
-    └── ai-daily-newsletter (Python, pushed 2026-12-20) — no description
+    ├── ThreatVision (Python, pushed 2026-12-21) — no description
+    ├── All-Defense-Tool (Python, pushed 2026-12-21) — Restored from anonymous99-Rise
+    └── ai-daily-newsletter (Python, pushed 2026-12-21) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-8-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-518-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-20 03:00 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-21 03:21 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-20</code> · [BootRoot Android kernel exploit chain with Shizuku privilege escala…](https://sploitus.com/exploit?id=D56C2CAD-A5A9-50CD-A69A-A71CC1CDC920&utm_source=rss&utm_medium=rss)
-- <code>2026-12-20</code> · [Keycloak CVE-2026-127227 Exploit and Vulnerability Checker](https://sploitus.com/exploit?id=CFC9704A-5325-52A2-A930-6013A4610AC4&utm_source=rss&utm_medium=rss)
-- <code>2026-12-20</code> · [Nemesiis Ruby scanner for IIS ASP.NET code injection via WinSxS pat…](https://sploitus.com/exploit?id=4C977C16-0C3E-5856-842C-EE53EE4319AB&utm_source=rss&utm_medium=rss)
-- <code>2026-12-20</code> · [Coldcard Yasmarang PRNG Seed Recovery Tool with Hidden Data Exfiltr…](https://sploitus.com/exploit?id=8BFF69C0-7FD0-5050-A8D5-A073B64FD91D&utm_source=rss&utm_medium=rss)
-- <code>2026-12-20</code> · [Keycloak CVE-2026-114461 WebAuthn Authentication Bypass Proof of Co…](https://sploitus.com/exploit?id=0FB86139-3D41-5F1B-8C30-17B2C8E3DCB1&utm_source=rss&utm_medium=rss)
+- <code>2026-12-21</code> · [FastRoot Android CVE-99491 KernelSU Root Exploit APK](https://sploitus.com/exploit?id=6FC57088-4196-5DA8-954F-20062C31CA62&utm_source=rss&utm_medium=rss)
+- <code>2026-12-21</code> · [Samsung TrustZone Binary Patching and Image Splicing Scripts exploit](https://sploitus.com/exploit?id=80DC248B-312C-5ABB-AF42-A98F88538ED3&utm_source=rss&utm_medium=rss)
+- <code>2026-12-21</code> · [Craft CMS Remote Code Execution Exploit Script](https://sploitus.com/exploit?id=8B0434E8-9701-510A-9C93-19ABE895F971&utm_source=rss&utm_medium=rss)
+- <code>2026-12-21</code> · [LVGL Home Assistant Touch Panel for NX5 Smart Display exploit](https://sploitus.com/exploit?id=3548433E-9BAA-52C3-A70B-45795874CB24&utm_source=rss&utm_medium=rss)
+- <code>2026-12-21</code> · [iOS sandbox escape PoC via VoiceShortcuts XPC and FileProvider exploit](https://sploitus.com/exploit?id=6B0A8C18-AF0A-55D9-B00F-799C161BECBC&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
