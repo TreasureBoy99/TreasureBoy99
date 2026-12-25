@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-24) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-24) — no description
-    └── VulnWatchDog (Python, pushed 2026-12-24) — no description
+    ├── ThreatVision (Python, pushed 2026-12-25) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-25) — no description
+    └── CVE (Python, pushed 2026-12-25) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-698-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-11-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-298-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-24 04:20 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-25 04:00 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-24</code> · [CVE-2026-159159 libopenapi-validator Auth Bypass Differential Lab e…](https://sploitus.com/exploit?id=08103EFE-DD8D-5B5F-A6F3-2C5380584ABE&utm_source=rss&utm_medium=rss)
-- <code>2026-12-24</code> · [Steam Client Service registry symlink LPE exploit in C#](https://sploitus.com/exploit?id=FE2C954A-9BCF-5D8C-BF69-53C3D5EAC444&utm_source=rss&utm_medium=rss)
-- <code>2026-12-24</code> · [PwnCTF 2026 CVE-2025-46279 iOS Exploit and Steganography Solver](https://sploitus.com/exploit?id=7B9FEA15-F3C0-5306-9A40-252F2EA801EB&utm_source=rss&utm_medium=rss)
-- <code>2026-12-24</code> · [CVE-2026-67467 Dynamo Pickle RCE Proof-of-Concept Exploit](https://sploitus.com/exploit?id=B0872734-57F8-5CF6-857F-ADAC1855320F&utm_source=rss&utm_medium=rss)
-- <code>2026-12-24</code> · [Galberik — Browser-Based PlayStation Exploit Chain](https://sploitus.com/exploit?id=CB3F9E50-EA64-5C47-8F36-30883DB6AB6F&utm_source=rss&utm_medium=rss)
+- <code>2026-12-25</code> · [PS5 14.x self-hosted jailbreak server with payload autoload exploit](https://sploitus.com/exploit?id=60B82DCB-D662-55F5-AF6B-29D5CA57161A&utm_source=rss&utm_medium=rss)
+- <code>2026-12-25</code> · [Letv TV kernel exploit and telnet-based remote management toolkit](https://sploitus.com/exploit?id=9D69D4C4-EB98-5924-AC67-A4332F81B709&utm_source=rss&utm_medium=rss)
+- <code>2026-12-25</code> · [DirtyInit Android IpSecManager Page Cache Privilege Escalation Exploit](https://sploitus.com/exploit?id=6096EBFD-AD7E-507B-AEB4-FDF54BA5FFDB&utm_source=rss&utm_medium=rss)
+- <code>2026-12-25</code> · [Python Keylogger with Webhook Delivery and Window Tracking exploit](https://sploitus.com/exploit?id=4645C69D-CFF5-5536-88C9-0E73C783C8BD&utm_source=rss&utm_medium=rss)
+- <code>2026-12-25</code> · [GhostLock A54x Exploit Runner and Root Shell Driver](https://sploitus.com/exploit?id=D4524966-E6EC-5CFB-BFA3-2AC4C9640C10&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
@@ -85,7 +85,7 @@
 
 #### ▸ [trailofbits](https://blog.trailofbits.com/feed/)
 
-- <code>2026-12-23</code> · [It’s 10 p.m. Do you know what your crypto is doing?](https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/)
+- <code>2026-12-23</code> · [Build a cryptographic inventory with Cryptogrep](https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/)
 - <code>2026-12-22</code> · [Escaping the Lean web editor's sandbox](https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/)
 - <code>2026-12-10</code> · [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
 <!-- DYNAMIC:END -->
