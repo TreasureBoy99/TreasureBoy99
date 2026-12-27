@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-26) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-26) — no description
-    └── CVE (Python, pushed 2026-12-26) — no description
+    ├── VulnWatchDog (Python, pushed 2026-12-27) — no description
+    ├── ThreatVision (Python, pushed 2026-12-27) — no description
+    └── ai-daily-newsletter (Python, pushed 2026-12-27) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-10-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-230-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-9-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-201-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-26 03:58 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-27 03:41 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-26</code> · [Terminus iOS kernel exploit and remote call framework](https://sploitus.com/exploit?id=731DC43C-F8EB-5619-9C5D-72532EAF69C0&utm_source=rss&utm_medium=rss)
-- <code>2026-12-26</code> · [Android kernel 3.4 root exploit and KernelSU jailbreak toolkit](https://sploitus.com/exploit?id=94B3D0A3-E2B2-582D-BC35-C6490C06799B&utm_source=rss&utm_medium=rss)
-- <code>2026-12-26</code> · [Terminus iOS Kernel Exploit and Remote Code Execution Tool](https://sploitus.com/exploit?id=5523FC7D-9B01-512F-993A-7F27D432F252&utm_source=rss&utm_medium=rss)
-- <code>2026-12-26</code> · [Python Keylogger with Periodic HTTP Data Exfiltration exploit](https://sploitus.com/exploit?id=888A0285-DA68-59F8-9891-19201A78D86C&utm_source=rss&utm_medium=rss)
-- <code>2026-12-26</code> · [HNMTN-Q Android kernel exploit and jailbreak app for HONOR X70](https://sploitus.com/exploit?id=92609B4A-EEBB-5669-873F-C9AB0BBC7F27&utm_source=rss&utm_medium=rss)
+- <code>2026-12-27</code> · [PS5 kernel exploit payload with FPKG patching and crypto emulation](https://sploitus.com/exploit?id=C8793662-D3A5-573C-87C5-116DD2901CF4&utm_source=rss&utm_medium=rss)
+- <code>2026-12-27</code> · [PS4 14.04 browser-based kernel exploit and jailbreak chain](https://sploitus.com/exploit?id=30CF2AA0-C7B6-5C2E-97BA-27FEF3F94384&utm_source=rss&utm_medium=rss)
+- <code>2026-12-27</code> · [FFA v1.0 Fragment Out-of-Bounds Read Kernel Module for RPMB Key Rec…](https://sploitus.com/exploit?id=C47D285B-759C-539A-8509-E77E788324C4&utm_source=rss&utm_medium=rss)
+- <code>2026-12-27</code> · [MSSQL Collation-Based Denial of Service Proof of Concept exploit](https://sploitus.com/exploit?id=89454BD6-5332-5BFE-921B-A7C1063E142A&utm_source=rss&utm_medium=rss)
+- <code>2026-12-27</code> · [Kerberos KDC Crash Proof-of-Concept Exploit Script](https://sploitus.com/exploit?id=C3F99AA9-1F04-5419-A527-635E78286965&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
