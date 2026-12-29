@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-28) — no description
-    ├── All-Defense-Tool (Python, pushed 2026-12-28) — Restored from anonymous99-Rise
-    └── ai-daily-newsletter (Python, pushed 2026-12-28) — no description
+    ├── ThreatVision (Python, pushed 2026-12-29) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-29) — no description
+    └── VulnWatchDog (Python, pushed 2026-12-29) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-9-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-393-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-9-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-506-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-28 04:03 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-29 05:26 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-28</code> · [Feitai FileAccess Path Traversal Proof of Concept exploit](https://sploitus.com/exploit?id=6DC08601-0923-5BDD-92DF-88EB52837577&utm_source=rss&utm_medium=rss)
-- <code>2026-12-28</code> · [WPUF Nested Shortcode Bypass PoC for CVE-2026-135648 exploit](https://sploitus.com/exploit?id=BA16C8A1-0995-5412-8384-B3140C659B68&utm_source=rss&utm_medium=rss)
-- <code>2026-12-28</code> · [CVE-2026-160639 kubeconfig exec plugin RCE differential lab exploit](https://sploitus.com/exploit?id=4AEF7DE3-383F-52F3-BFC2-A953D265552C&utm_source=rss&utm_medium=rss)
-- <code>2026-12-28</code> · [PySilon Discord Bot-Based Remote Access Trojan Builder exploit](https://sploitus.com/exploit?id=CC54875E-D793-59E7-AC5A-8E197A652EC0&utm_source=rss&utm_medium=rss)
-- <code>2026-12-28</code> · [Aerospike UDF Remote Code Execution Exploit Scripts](https://sploitus.com/exploit?id=0AD14A13-8C3E-50E4-84D9-E9AE41C03316&utm_source=rss&utm_medium=rss)
+- <code>2026-12-29</code> · [Ghostlock Android Kernel Exploit Framework and Profile Generator](https://sploitus.com/exploit?id=C260C4B2-B243-5E5C-92A1-5DE3E4034CA8&utm_source=rss&utm_medium=rss)
+- <code>2026-12-29</code> · [Adminer GHSA-ppcf-545x-q33p Pre-Auth RCE Proof of Concept exploit](https://sploitus.com/exploit?id=3C036A9C-FB19-5DFB-A929-0962D085729E&utm_source=rss&utm_medium=rss)
+- <code>2026-12-29</code> · [Adminer GHSA-ppcf-545x-q33p Pre-Auth RCE Proof of Concept exploit](https://sploitus.com/exploit?id=2970A43F-4009-5D18-B2A9-3568AFEA2C0E&utm_source=rss&utm_medium=rss)
+- <code>2026-12-28</code> · [Terminus iOS kernel read-write and remote-call exploit toolkit](https://sploitus.com/exploit?id=73191809-64DC-5A6B-9D08-19FB0F89D383&utm_source=rss&utm_medium=rss)
+- <code>2026-12-28</code> · [kTLS splice-based privilege escalation via su binary patching exploit](https://sploitus.com/exploit?id=B2A5FAB6-43DB-5809-897B-0D12DD7EC17C&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
