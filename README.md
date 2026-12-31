@@ -37,9 +37,9 @@
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── ThreatVision (Python, pushed 2026-12-30) — no description
-    ├── ai-daily-newsletter (Python, pushed 2026-12-30) — no description
-    └── CVE (Python, pushed 2026-12-30) — no description
+    ├── ThreatVision (Python, pushed 2026-12-31) — no description
+    ├── ai-daily-newsletter (Python, pushed 2026-12-31) — no description
+    └── VulnWatchDog (Python, pushed 2026-12-31) — no description
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -55,9 +55,9 @@
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-9-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-926-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-9-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-26-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-176-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-7-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-522-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-30 04:22 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-31 04:33 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -71,11 +71,11 @@
 <!-- DYNAMIC:START -->
 #### ▸ Sploitus (exploits & CVEs)
 
-- <code>2026-12-30</code> · [XE CMS Widget Preview SQL Injection Proof of Concept exploit](https://sploitus.com/exploit?id=BF224D8F-3ACC-58D1-894E-04C0F2403483&utm_source=rss&utm_medium=rss)
-- <code>2026-12-30</code> · [moto-root Android kernel exploit toolkit with dirtywrap and dirtyfr…](https://sploitus.com/exploit?id=15572777-F4E6-55E6-B1EC-5B4D2E2AE0D8&utm_source=rss&utm_medium=rss)
-- <code>2026-12-30</code> · [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=1D72C472-1ADB-5661-97CE-6FC96BEC05E3&utm_source=rss&utm_medium=rss)
-- <code>2026-12-30</code> · [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=A16B1228-40D6-5BC0-B1C4-7043409A318C&utm_source=rss&utm_medium=rss)
-- <code>2026-12-29</code> · [Windows SharedSection memory zeroing proof of concept exploit](https://sploitus.com/exploit?id=0C5D505A-51BF-502D-87BF-80272B8FEE00&utm_source=rss&utm_medium=rss)
+- <code>2026-12-31</code> · [Keycloak consent bypass and credential reset exploit script](https://sploitus.com/exploit?id=82ED9767-A208-58E8-95E4-ADC760DF7CDF&utm_source=rss&utm_medium=rss)
+- <code>2026-12-31</code> · [CVE-2026-114015 TLS MITM exploit with ARP spoofing](https://sploitus.com/exploit?id=ECF94318-05B3-5AFC-9EFE-1D575E47CD26&utm_source=rss&utm_medium=rss)
+- <code>2026-12-31</code> · [Amazon Dash Button firmware dump exploit proof of concept](https://sploitus.com/exploit?id=622ECE90-0D4E-575C-AF1B-54939C900E00&utm_source=rss&utm_medium=rss)
+- <code>2026-12-31</code> · [CIMD OAuth Authorization Code Hijack Attack Lab with Flask IdP exploit](https://sploitus.com/exploit?id=BF40D266-2D28-5353-9FFC-648DF2BACD06&utm_source=rss&utm_medium=rss)
+- <code>2026-12-31</code> · [phpxmlrpc: Deserialization exploit](https://sploitus.com/exploit?id=1DAYEXPLOIT:CVE-2026-160850&utm_source=rss&utm_medium=rss)
 
 #### ▸ [steipete](https://steipete.me/rss.xml)
 
